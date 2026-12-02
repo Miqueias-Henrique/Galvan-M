@@ -20,7 +20,7 @@ O site é dividido em quatro seções principais:
 
 - **Dial & Núcleo 3D**: o núcleo do Omnitrix no banner possui mecanismo 3D de elevação ao passar o cursor ou clicar; já o retrato lateral aciona o obturador e alterna entre as seções (também navegável pelas teclas `1` a `4` ou setas).
 - **Micro-reações HUD**: métricas, barras de telemetria, chips de tecnologias e cards respondem individualmente com ondas radiais, recarga de progresso, trava luminosa e feedback sonoro sintetizado (`Som: ON/OFF`).
-- **Temas sorteados**: a cada acesso, a página escolhe aleatoriamente uma entre 11 paletas baseadas em diferentes versões da franquia (*Ben 10 Clássico*, *Alien Force*, *Omniverse*, *Albedo*, *Gwen 10*, *Ben 23*, *Mad Ben*, *Benzarro*, *Nega Ben*, *Bad Ben* e *Ben 10.000*).
+- **Temas sorteados**: a cada acesso, a página escolhe aleatoriamente uma entre 10 paletas baseadas em diferentes versões da franquia (*Ben 10 Clássico*, *Alien Force*, *Omniverse*, *Albedo*, *Gwen 10*, *Ben 23*, *Mad Ben*, *Nega Ben*, *Bad Ben* e *Ben 10.000*).
 - **Fundo Galvaniano em Canvas**: circuito e malha hexagonal inspirados em Galvan B desenhados em HTML5 Canvas, com Tilt 3D adaptável para desktop e mobile.
 
 ## Arquivos do repositório
